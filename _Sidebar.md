@@ -5,6 +5,7 @@ Here is the catalogue for PS's wiki page:
 [Home](https://github.com/choosehappy/PatchSorter/wiki/Home):
 1. [PatchSorter Pages](https://github.com/choosehappy/PatchSorter/wiki/PatchSorter-Pages)
 - [Project Page](https://github.com/choosehappy/PatchSorter/wiki/Project-Page)
+- [Upload Images Page](https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page)
 - [Image List Page](https://github.com/choosehappy/PatchSorter/wiki/Image-List-Page)
 - [Embedding Page](https://github.com/choosehappy/PatchSorter/wiki/Embedding-Page)
 - [Annotation Page](https://github.com/choosehappy/PatchSorter/wiki/Annotation-Page)
