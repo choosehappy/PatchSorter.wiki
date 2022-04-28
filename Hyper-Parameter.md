@@ -6,7 +6,6 @@ These hyper-parameters can be modified in the *config.ini* file.
 - [flask]
 - [train_dl]
 - [make_embed]
-- [show_patches]
 
 ---
 When labelling different cells/object types, user needs to adjust the patchsize to be able to view the object correctly while assigning a label.
