@@ -26,5 +26,12 @@ Here is the catalog for PS's wiki page:
 
 Please use the below to cite this paper if you find this repository useful or if you use the software shared here in your research.
 ```
-
+  @misc{,
+      title={PatchSorter a high throughput open-source digital pathology tool for histologic object labeling}, 
+      author={},
+      year={2022},
+      eprint={},
+      archivePrefix={},
+      primaryClass={}
+  }
 ```
