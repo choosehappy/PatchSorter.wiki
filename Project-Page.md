@@ -7,7 +7,7 @@ The users could view *Creation date&time*, *No of images*, *model iteration*, an
 - Creation date&time：PatchSorter (PS) database records the creation time and date of the project.
 - No of images: indicates the number of images uploaded in the project.
 - Model iteration: Let *N* refer to *Model iteration*. "N = -1" indicates that an DL trained model has not been initialized. "N = 0" indicates that an DL model is trained and available for the project. 
-- No of Cell Labels: indicates the number of labels to be created to label the cell/objects in the project level. 
+- No of Cell Labels: indicates the number of labels to be created to label the cell/objects in the project level. \
   *Note* : User would not be able to add/delete more labels later, hence this needs to be defined correctly at the time of project creation.
 
 PS *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/). The users are welcomed to check our latest update.
