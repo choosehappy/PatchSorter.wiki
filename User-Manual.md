@@ -33,7 +33,7 @@ The image below shows, make patches successfully completed, and the next step is
 The image below shows, training DL successfully completed, and the next step is *Embed Patches* 
 
 <div align="center">
-    <img src="images/train_and_embed_ui.gif"/>
+    <img src="images/usermanual_train_embed.gif"/>
 </div>
 
 After the patches are embedded, a 2D scatter plot with all the patches represented as dot will be presented to the user.
