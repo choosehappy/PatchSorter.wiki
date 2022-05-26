@@ -46,7 +46,8 @@ User can click on *Show Patches* to check the distribution of the patches on the
 </div>
 
 ##### 8. Labelling
-On lasso over the plot points, the patches are loaded in the grid form. 
+On lasso over the plot points, the patches are loaded in the grid form. \
+
 <div align="center">
     <img src="images/usermanual_patch_grid.png"/>
 </div>
