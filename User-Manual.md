@@ -22,10 +22,19 @@ The user could change the port number in the *config.ini* file.
 * PatchSorter also supports uploaded pre-labelled data in form of a csv file.
 refer to - https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page for more details
 
-##### 5. Make Patches, (Re)train Model 0, Embed Patches, View Embed
+##### 5. Make Patches, View Embed
 The image below shows, make patches successfully completed, and the next step is *View Embed* which directs user to *Embedding Page*.
 
 <div align="center">
     <img src="images/UserManual_Make_Patches.png"/>
 </div>
 
+##### 6. Train DL, Embed Patches
+The image below shows, training DL successfully completed, and the next step is *Embed Patches* 
+
+<div align="center">
+    <img src="images/UserManual_Make_Patches.png"/>
+</div>
+
+After the patches are embedded, a 2D scatter plot with all the patches represented as dot will be presented to the user.
+The patches will be clustered based on unsupervised Deep Learning Model and further labelling , re training and embedding they will be further seperated into homogenous clusters.
