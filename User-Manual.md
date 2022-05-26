@@ -14,7 +14,7 @@ The user could change the port number in the *config.ini* file.
 
 ##### 4. Create a new project, add images to the project
 <div align="center">
-    <img src="images/UserManual_CreateProjectandUploadImage.gif"/>
+    <img src="images/usermanual_project_creation.gif"/>
 </div>
 
 * PatchSorter requires users to upload images and masks, supported types of masks are *QuickAnnotator Masks*, *Binary Mask*, *Labelled Mask* and *Indexed Mask*.
