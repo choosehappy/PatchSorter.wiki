@@ -44,3 +44,18 @@ User can click on *Show Patches* to check the distribution of the patches on the
 <div align="center">
     <img src="images/usermanual_show_patches.gif"/>
 </div>
+
+##### 8. Labelling
+On lasso over the plot points, the patches are loaded in the grid form. 
+<div align="center">
+    <img src="images/usermanual_patch_grid.png"/>
+</div>
+Each patch will be shown with two colored border. Outer border indicates the predicted class and inner border is the ground truth, on unlabelled objects ground truth will be shown in black. 
+<div align="center">
+    <img src="images/closeup_patchgrid.png"/>
+</div>
+Once labelled it will change to the color of the class. The below image shows the process of labelling in brief.
+<div align="center">
+    <img src="images/usermanual_labelling.gif"/>
+</div>
+
