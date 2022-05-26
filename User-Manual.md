@@ -42,7 +42,7 @@ The patches will be clustered based on unsupervised Deep Learning Model and with
 ##### 7. Show Patches
 User can click on *Show Patches* to check the distribution of the patches on the plot.
 <div align="center">
-    <img src="images/usermanual_show_patches.gif"/>
+    <img src="images/usermanual_show_patches.png"/>
 </div>
 
 ##### 8. Labelling
