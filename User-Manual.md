@@ -37,4 +37,4 @@ The image below shows, training DL successfully completed, and the next step is 
 </div>
 
 After the patches are embedded, a 2D scatter plot with all the patches represented as dot will be presented to the user.
-The patches will be clustered based on unsupervised Deep Learning Model and further labelling , re training and embedding they will be further seperated into homogenous clusters.
+The patches will be clustered based on unsupervised Deep Learning Model and with further labelling , re training and embedding they will be separated into homogenous clusters.
