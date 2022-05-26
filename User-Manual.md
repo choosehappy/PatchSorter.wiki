@@ -38,3 +38,9 @@ The image below shows, training DL successfully completed, and the next step is 
 
 After the patches are embedded, a 2D scatter plot with all the patches represented as dot will be presented to the user.
 The patches will be clustered based on unsupervised Deep Learning Model and with further labelling , re training and embedding they will be separated into homogenous clusters.
+
+##### 7. Show Patches
+User can click on *Show Patches* to check the distribution of the patches on the plot.
+<div align="center">
+    <img src="images/usermanual_show_patches.gif"/>
+</div>
