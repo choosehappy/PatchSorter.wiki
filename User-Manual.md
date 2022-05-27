@@ -60,3 +60,9 @@ Once labelled it will change to the color of the class. The below image shows th
     <img src="images/usermanual_labelling.gif"/>
 </div>
 
+##### 9. Re-Train and Embed
+Once some labelling is done, user will see an update in the labelling percentage, shown in screen below in green bubble.
+<div align="center">
+    <img src="images/um_label_percent.png"/>
+</div>
+
