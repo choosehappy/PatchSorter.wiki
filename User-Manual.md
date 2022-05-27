@@ -14,7 +14,7 @@ The user could change the port number in the *config.ini* file.
 
 ##### 4. Create a new project, add images to the project
 <div align="center">
-    <img src="images/usermanual_project_creation.gif"/>
+    <img src="images/user_manual/um_project_creation.gif"/>
 </div>
 
 * PatchSorter requires users to upload images and masks, supported types of masks are *QuickAnnotator Masks*, *Binary Mask*, *Labelled Mask* and *Indexed Mask*.
@@ -26,14 +26,14 @@ refer to - https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page for
 The image below shows, make patches successfully completed, and the next step is *View Embed* which directs user to *Embedding Page*.
 
 <div align="center">
-    <img src="images/UserManual_Make_Patches.png"/>
+    <img src="images/user_manual/tbd.png"/>
 </div>
 
 ##### 6. Train DL, Embed Patches
 The image below shows, training DL successfully completed, and the next step is *Embed Patches* 
 
 <div align="center">
-    <img src="images/usermanual_train_embed.gif"/>
+    <img src="images/user_manual/um_train_embed.gif"/>
 </div>
 
 After the patches are embedded, a 2D scatter plot with all the patches represented as dot will be presented to the user.
@@ -42,27 +42,41 @@ The patches will be clustered based on unsupervised Deep Learning Model and with
 ##### 7. Show Patches
 User can click on *Show Patches* to check the distribution of the patches on the plot.
 <div align="center">
-    <img src="images/usermanual_show_patches.png"/>
+    <img src="images/user_manual/um_show_patches.png"/>
 </div>
 
 ##### 8. Labelling
 On lasso over the plot points, the patches are loaded in the grid form. \
 
 <div align="center">
-    <img src="images/usermanual_patch_grid.png"/>
+    <img src="images/user_manual/um_patch_grid.png"/>
 </div>
 Each patch will be shown with two colored border. Outer border indicates the predicted class and inner border is the ground truth, on unlabelled objects ground truth will be shown in black. 
 <div align="center">
-    <img src="images/closeup_patchgrid.png"/>
+    <img src="images/user_manual/um_closeup_patchgrid.png"/>
 </div>
 Once labelled it will change to the color of the class. The below image shows the process of labelling in brief.
 <div align="center">
-    <img src="images/usermanual_labelling.gif"/>
+    <img src="images/user_manual/um_labelling.gif"/>
 </div>
-
-##### 9. Re-Train and Embed
 Once some labelling is done, user will see an update in the labelling percentage, shown in screen below in green bubble.
 <div align="center">
-    <img src="images/um_label_percent.png"/>
+    <img src="images/user_manual/um_label_percent.png"/>
 </div>
+And user could train the DL model and re-embed to see the clusters getting more organized homogenously.
+
+##### 9. Re-Train and Embed
+The screen below is showing process of re-training and embedding. And the plot will get refreshed with the clusters seperated better and would be effective for a faster labelling.
+<div align="center">
+    <img src="images/user_manual/um_retrainAndembed.gif"/>
+</div>
+
+##### 10. View Predictions and Annotations 
+* Viewing the DL learning model predicted cell/object labels overlayed on the image.
+* Viewing the annotated cell/object labels (labels that user assigned) overlayed on the image. Black color here would depict unlabeled data.
+These features help the user to view the labels with a better context and has an option to fine tune the labelling and update them back in the system.
+<div align="center">
+    <img src="images/user_manual/um_viewAnnotation_Pred.gif"/>
+</div>
+The overlay mask and image also get saved in the projects folder in PatchSorter directory.
 
