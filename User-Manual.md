@@ -23,7 +23,8 @@ The user could change the port number in the *config.ini* file.
 refer to - https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page for more details
 
 ##### 5. Make Patches, View Embed
-The uploaded images are divided in PS in patches of a user defined size, currently the User Interface supports patches of 32px, 64px and 256 px, this needs to be configured in config.ini file prior to Make Patches step.
+The uploaded images are divided in PS in patches of a user defined size, currently the User Interface supports patches of 32px, 64px and 256 px, this needs to be configured in config.ini file prior to Make Patches step.\
+Refer to --https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter#:~:text=%5Bmake_embed%5D-,%5Bcommon%5D,-patchsize%3A%20Currently%20the
 The image below shows, make patches successfully completed, and the next step is *View Embed* which directs user to *Embedding Page*.
 
 <div align="center">
