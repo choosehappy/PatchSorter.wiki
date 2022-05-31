@@ -28,7 +28,7 @@ Refer to --https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter \
 The image below shows, make patches successfully completed, and the next step is *View Embed* which directs user to *Embedding Page*.
 
 <div align="center">
-    <img src="images/user_manual/tbd.png"/>
+    <img src="images/user_manual/um_make_patches.gif"/>
 </div>
 
 ##### 6. Train DL, Embed Patches
