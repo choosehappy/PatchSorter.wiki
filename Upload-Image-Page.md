@@ -14,6 +14,6 @@ PS tool provides users some robust options to upload images, user could choose b
 
 ##### 1.File List
 ##### 2.Step By Step
- where user first uploads images, then masks(PS support 4 types of masks) and then labels (optional step, available for users)
+ User first uploads images, then masks(PS support 4 types of masks) and then labels (optional step)
 
 
