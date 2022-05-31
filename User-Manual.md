@@ -19,6 +19,9 @@ The user could change the port number in the *config.ini* file.
 
 * PatchSorter requires users to upload images and masks, supported types of masks are *QuickAnnotator Masks*, *Binary Mask*, *Labelled Mask* and *Indexed Mask*.
 * User could drag drop images or could provide a folder path to upload from, or provide a comma seperated list of image and mask names with folder path.
+<div align="center">
+    <img src="images/upload_images/Screen3_StepByStep.gif"/>
+</div>
 * PatchSorter also supports uploaded pre-labelled data in form of a csv file.
 refer to - https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page for more details
 
