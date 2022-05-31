@@ -2,14 +2,14 @@ PatchSorter (PS) currently does not support reading whole slides images (WSI) di
 
 After creating a project, a user is directed to the images page, where a user would Upload images
 <div align="center">
-    <img src="images/upload_images/screen1.gif"/>
+    <img src="images/upload_images/screen1.png"/>
 </div>
 
 PS tool provides users some robust options to upload images, user could choose between
 * Upload a csv list of filenames with a full file path.
 * Upload using a step by step approach
 <div align="center">
-    <img src="images/upload_images/screen2.gif"/>
+    <img src="images/upload_images/Screen2.gif"/>
 </div>
 
 ##### 1.File List
