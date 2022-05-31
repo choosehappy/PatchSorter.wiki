@@ -24,7 +24,7 @@ refer to - https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page for
 
 ##### 5. Make Patches, View Embed
 The uploaded images are divided in PS in patches of a user defined size, currently the User Interface supports patches of 32px, 64px and 256 px, this needs to be configured in config.ini file prior to Make Patches step.\
-Refer to --https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter#:~:text=%5Bmake_embed%5D-,%5Bcommon%5D,-patchsize%3A%20Currently%20the
+Refer to --https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter \
 The image below shows, make patches successfully completed, and the next step is *View Embed* which directs user to *Embedding Page*.
 
 <div align="center">
@@ -48,8 +48,7 @@ User can click on *Show Patches* to check the distribution of the patches on the
 </div>
 
 ##### 8. Labelling
-On lasso over the plot points, the patches are loaded in the grid form. \
-
+On lasso over the plot points, the patches are loaded in the grid form.
 <div align="center">
     <img src="images/user_manual/um_patch_grid.png"/>
 </div>
