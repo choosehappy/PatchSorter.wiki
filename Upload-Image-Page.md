@@ -17,6 +17,7 @@ File list, needs to be a comma seperated file(csv) with three columns, column1 c
 <div align="center">
     <img src="images/upload_images/Screen3_FileList.gif"/>
 </div>
+
 ##### 2.Step By Step
  User first uploads images, then masks(PS support 4 types of masks) and then labels (optional step)
 In step by step approach if a user has few images, they could navigate to the folder and choose the files or drag and drop them.
