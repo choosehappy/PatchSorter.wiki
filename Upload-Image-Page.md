@@ -15,5 +15,12 @@ PS tool provides users some robust options to upload images, user could choose b
 ##### 1.File List
 ##### 2.Step By Step
  User first uploads images, then masks(PS support 4 types of masks) and then labels (optional step)
-
+In step by step approach if a user has few images, they could navigate to the folder and choose the files or drag and drop them.
+<div align="center">
+    <img src="images/upload_images/Screen3_StepByStep.gif"/>
+</div>
+Or can choose to load a folder and provide a path to the folder containing the images.
+<div align="center">
+    <img src="images/upload_images/Screen3_StepByStep_loadfolder"/>
+</div>
 
