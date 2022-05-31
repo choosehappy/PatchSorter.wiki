@@ -21,6 +21,6 @@ In step by step approach if a user has few images, they could navigate to the fo
 </div>
 Or can choose to load a folder and provide a path to the folder containing the images.
 <div align="center">
-    <img src="images/upload_images/Screen3_StepByStep_loadfolder"/>
+    <img src="images/upload_images/Screen3_StepByStep_loadfolder.gif"/>
 </div>
 
