@@ -3,5 +3,5 @@ PatchSorter has 4 web page user interfaces coded in JavaScript and HTML5. Here a
 - [Project Page](https://github.com/choosehappy/PatchSorter/wiki/Project-Page)
 - [Upload Image](https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page)
 - [Image List Page](https://github.com/choosehappy/PatchSorter/wiki/Image-List-Page)
-- [View Embed](https://github.com/choosehappy/PatchSorter/wiki/View-Embed-Page)
+- [View Embed Page](https://github.com/choosehappy/PatchSorter/wiki/View-Embed-Page)
 - [ImageOutput Page](https://github.com/choosehappy/PatchSorter/wiki/ImageOutput-Page)
