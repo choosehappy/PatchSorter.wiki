@@ -8,7 +8,7 @@ Here is the catalogue for PS's wiki page:
 - [Upload Images Page](https://github.com/choosehappy/PatchSorter/wiki/Upload-Image-Page)
 - [Image List Page](https://github.com/choosehappy/PatchSorter/wiki/Image-List-Page)
 - [View Embed Page](https://github.com/choosehappy/PatchSorter/wiki/Embedding-Page)
-- [Image Output](https://github.com/choosehappy/PatchSorter/wiki/Annotation-Page)
+- [Image Output Page](https://github.com/choosehappy/PatchSorter/wiki/Annotation-Page)
 2. [User Guide](https://github.com/choosehappy/PatchSorter/wiki/User-Guide)
 - [Hyper-Parameter](https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter)
 - [Workflow Chart](https://github.com/choosehappy/PatchSorter/wiki/Worflow-Chart)
