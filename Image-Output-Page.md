@@ -18,5 +18,5 @@ This would show user model predicted labels overlayed on the image.
     <img src="images/image_output/view_predictions.png"/>
 </div>
 
-Note : User can fine tune labels from either View Predictions or View Annotations, the updates will reflect in both actions on refresh of image.
+*Note* : User can fine tune labels from either View Predictions or View Annotations, the updates will reflect in both actions on refresh of image.
 Once groundtruth is assigned to an cell/object its predicted label value is overwritted by groundtruth value.
