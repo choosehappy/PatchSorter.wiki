@@ -2,7 +2,7 @@ PS has a feature to view labels overlayed on the image and helps users visualize
 
 User also has an option to view all the patch_ids by choosing the View Patch_ids option
 <div align="center">
-    <img src="images/user_manual/um_train_embed.gif"/>
+    <img src="images/image_output/image_output_demo.gif"/>
 </div>
 
 ###### 1.View Annotations
