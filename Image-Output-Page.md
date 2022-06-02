@@ -9,13 +9,13 @@ User also has an option to view all the patch_ids by choosing the View Patch_ids
 This would show user groundtruth labels overlayed on the image. If user has not assigned any groundtruth labels, the annotation will be shown in black indicating unlabelled data.
 
 <div align="center">
-    <img src="images/image_output/view_annotations.png"/>
+    <img src="images/image_output/view_annotation.png"/>
 </div>
 
 ###### 2.View Predictions
 This would show user model predicted labels overlayed on the image.
 <div align="center">
-    <img src="images/image_output/view_predictions.png"/>
+    <img src="images/image_output/view_prediction.png"/>
 </div>
 
 *Note* : User can fine tune labels from either View Predictions or View Annotations, the updates will reflect in both actions on refresh of image.
