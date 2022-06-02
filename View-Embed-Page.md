@@ -26,6 +26,8 @@ Tool also has a list of short cuts added which will help label faster, and save 
 </div>
 
 ###### 4. Re Train and Embed Patches
+After labelling a small amount, user should re train the deeplearning model, which will consider the labels and do a semi supervised training, and a re-embed will have the clusters more enhanced and grouped together further helping the user labelling.
+A quick view of show patches show the distribution after iterative training and embedding.
 <div align="center">
     <img src="images/view_embed/show_patches_training_embed_iteration1.png"/>
 </div>
