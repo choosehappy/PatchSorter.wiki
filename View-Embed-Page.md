@@ -26,7 +26,9 @@ Tool also has a list of short cuts added which will help label faster, and save 
 </div>
 
 ###### 4. Re Train and Embed Patches
-
+<div align="center">
+    <img src="images/view_embed/show_patches_training_embed_iteration1.gif"/>
+</div>
 ###### 5 Class distribution Enhanced.
 <div align="center">
     <img src="images/view_embed/patches_class_lymphocytes.png"/>
