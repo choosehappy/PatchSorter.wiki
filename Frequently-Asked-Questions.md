@@ -32,3 +32,6 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 </div>
 
 
+## What are the various types of Mask image supported by PatchSorter(PS)?
+PS supports four types of masks, 1.QuickAnnotator Masks(Masks obtained out of QuickAnnotator), 2.Binary Mask, 3.Indexed Mask and 4.Labelled Mask
+
