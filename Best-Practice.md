@@ -19,7 +19,15 @@ And a plot will be displayed to the user, at this points
 
 ##### 4. Re-Train DL and Embed Patches
 Once user has some data annotated/labelled, a re-training of the deep learning model and Embed Patches would help obtain the separation between the clusters based on the annotated information provided by the user.
-During the retrain of the model, parameter like prev_model_init, numepochs, num_epochs_earlystop , num_min_epochs and unlabeled_percent will be considered and the model training can be more effective. More details in [Train DL](https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter) section on Hyper-Parameter page.
+During the retrain of the model, parameter like prev_model_init, numepochs, num_epochs_earlystop , num_min_epochs and unlabeled_percent will be considered and the model training will converge faster. More details in [Train DL](https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter) section on Hyper-Parameter page.
+
+After this once the plot will be loaded and user does a Show Patches, the patches will be more homogenously clustered and displayed.
+Also now the labelled data clusters will be separated out clearly. And user could also filter by Discordant and fix any annotation issue.
+
+Now lasso on a certain homogenous regions would further help a faster annotations.
+
+And this way a user would repeat steps 3 and 4 and have a good faster result.
+Note : There should be a bit of a balance, if user has 1000 labelled patches and then annotate 10 more patches, retraining and embedding is not going to improve things. A good rule of thumb is probably atleast 50% (25%) more data is needed before a retraining to get a good result.
 
 
 
