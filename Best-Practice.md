@@ -9,7 +9,7 @@ The initial training epocs will be defined by the user or defaults to 100, syste
 
 ##### 2. Embed Patches
 After the model is been trained , user would Embed Patches in 2D space and clusters would be formed based on the number of classes defined in the project.
-And a plot will be displayed to the user, at this points user should click on [Show Patches] and view how the patches are distributed over the plot.
+And a plot will be displayed to the user, at this points user should click on [Show Patches](https://github.com/choosehappy/PatchSorter/wiki/View-Embed-Page#2show-patches) and view how the patches are distributed over the plot.
 
 
 
