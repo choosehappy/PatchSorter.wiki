@@ -19,6 +19,7 @@ And a plot will be displayed to the user, at this points
 
 ##### 4. Re-Train DL and Embed Patches
 Once user has some data annotated/labelled, a re-training of the deep learning model and Embed Patches would help obtain the separation between the clusters based on the annotated information provided by the user.
+During the retrain of the model, parameter like prev_model_init, numepochs, num_epochs_earlystop , num_min_epochs and unlabeled_percent will be considered and the model training can be more effective. More details in [Train DL](https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter) section on Hyper-Parameter page.
 
 
 
