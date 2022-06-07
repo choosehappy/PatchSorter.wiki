@@ -34,8 +34,8 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 
 ## What are the various types of Mask image supported by PatchSorter(PS)?
 PS supports four types of masks, 
-1.QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
-2.Binary Mask
-3.Indexed Mask
-4.Labelled Mask
+1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
+2. Binary Mask
+3. Indexed Mask
+4. Labelled Mask
 
