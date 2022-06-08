@@ -39,3 +39,5 @@ PS supports four types of masks,
 3. Indexed Mask
 4. Labelled Mask
 
+## What is the format of csv list for File Upload?
+
