@@ -42,5 +42,5 @@ A quick view of show patches show the distribution after iterative training and 
 ###### 6. Search Patches
 PS also has a feature called Search Patches, this feature helps search similar patches based on the image provided by the user.
 <div align="center">
-    <img src="images/view_embed/search_patches.png"/>
+    <img src="images/view_embed/search_patches.gif"/>
 </div>
