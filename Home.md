@@ -5,7 +5,7 @@ Here is the catalog for PS's wiki page:
 - [User Guide](https://github.com/choosehappy/PatchSorter/wiki/User-Guide)
 - [Frequently Asked Questions](https://github.com/choosehappy/PatchSorter/wiki/Frequently-Asked-Questions)
 
-
+![PatchSorter_Labelling_UI](images/patchsorter_tool.gif)
 
 ## Download
 
