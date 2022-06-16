@@ -6,10 +6,12 @@ Please [refer](https://github.com/choosehappy/QuickAnnotator/wiki/User-Manual#1-
 ```
 cd PatchSorter
 python PS.py
+```
 
 ##### 3. Open Chrome, go to
 ```
 http://localhost:5555
+```
 The user could change the port number in the *config.ini* file.
 
 ##### 4. Create a new project, add images to the project
