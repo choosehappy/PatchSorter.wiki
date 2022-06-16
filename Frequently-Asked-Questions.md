@@ -37,10 +37,10 @@ PS supports four types of masks,
 1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
 A sample of QA image  
 <div align="center">
-    <img src="images/qa_mask.png"/>
+    <img src="images/faq_images/qa_mask.png"/>
 </div>
 Synthetic image of a QA mask could look like below.
-![alt-text-1](qa_gc_mask_syntetic1.png "title-1") ![alt-text-2](qa_gc_mask_syntetic1.png "title-2")
+![alt-text-1](images/faq_images/qa_gc_mask_syntetic1.png "title-1") ![alt-text-2](images/faq_images/qa_gc_mask_syntetic1.png "title-2")
 2. Binary Mask
 <div align="center">
     <img src="images/binary_mask.png"/>
