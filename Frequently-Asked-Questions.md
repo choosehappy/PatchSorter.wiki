@@ -42,9 +42,9 @@ A sample of QA image
 </div>
 Synthetic image of a QA mask could look like below.
 <p float="left">
-  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" />
-  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" /> 
-  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" />
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png"/>
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png"/> 
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png"/>
 </p>
 
 2. Binary Mask
