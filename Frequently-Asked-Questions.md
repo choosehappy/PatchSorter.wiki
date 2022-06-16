@@ -67,7 +67,7 @@ A synthetic example of an indexed mask.
 
 4. Labelled Mask
 <div align="center">
-    <img src="images/labelled_mask.png"/>
+    <img src="images/faq_images/labelled_mask.png"/>
 </div>
 Some synthetic examples of labelled mask.
 <p float="left">
