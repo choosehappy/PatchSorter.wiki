@@ -34,13 +34,11 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 
 ## What are the various types of Mask image supported by PatchSorter(PS)?
 PS supports four types of masks, 
-1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
-
-A sample of QA image  
+1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator) 
 <div align="center">
     <img src="images/faq_images/qa_mask.png"/>
 </div>
-Synthetic image of a QA mask could look like below.
+Some synthetic examples of QA mask.
 <p float="left">
   <img src="images/faq_images/qa_gc_mask_syntetic1.png"/>
   <img src="images/faq_images/qa_gc_mask_syntetic2.png"/> 
@@ -49,20 +47,34 @@ Synthetic image of a QA mask could look like below.
 
 2. Binary Mask
 <div align="center">
-    <img src="images/binary_mask.png"/>
+    <img src="images/faq_images/binary_mask.png"/>
 </div>
-2. Binary Mask
-<div align="center">
-    <img src="images/binary_mask.png"/>
-</div>
+Some synthetic examples of binary mask.
+<p float="left">
+  <img src="images/faq_images/binary_mask_syntetic1.png"/>
+  <img src="images/faq_images/binary_mask_syntetic2.png"/> 
+</p>
+
 3. Indexed Mask
+<div align="center">
+    <img src="images/faq_images/indexed_mask.png"/>
+</div>
+A synthetic example of an indexed mask.
+<p float="left">
+  <img src="images/faq_images/indexed_mask_syntetic1.png"/>
+</p>
+
+
+4. Labelled Mask
 <div align="center">
     <img src="images/labelled_mask.png"/>
 </div>
-4. Labelled Mask
-<div align="center">
-    <img src="images/indexed_mask.png"/>
-</div>
+Some synthetic examples of labelled mask.
+<p float="left">
+  <img src="images/faq_images/labelled_gc_mask_syntetic1.png"/>
+  <img src="images/faq_images/labelled_gc_mask_syntetic2.png"/> 
+  <img src="images/faq_images/labelled_rgb_mask_syntetic3.png"/> 
+</p>
 
 ## What is the format of csv list for File Upload?
 
