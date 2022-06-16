@@ -76,5 +76,15 @@ Some synthetic examples of labelled mask.
   <img src="images/faq_images/labelled_rgb_mask_syntetic3.png"/> 
 </p>
 
-## What is the format of csv list for File Upload?
+## What is the format of File list Upload?
+FileList - would contain 3 columns.
+Column 1 - should contain image name with its absolute filepath
+Column 2 - should contain image mask name with its absolute filepath
+Column 3 - should contain image csvlabels file name with its absolute filepath.
+If user chooses not have a mask or a csvlabels file, that column should be left empty
+Example below is a file with no mask names
+<div align="center">
+    <img src="images/faq_images/file_list_image.png"/>
+</div>
+
 
