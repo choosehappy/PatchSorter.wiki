@@ -35,12 +35,18 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 ## What are the various types of Mask image supported by PatchSorter(PS)?
 PS supports four types of masks, 
 1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
+
 A sample of QA image  
 <div align="center">
     <img src="images/faq_images/qa_mask.png"/>
 </div>
 Synthetic image of a QA mask could look like below.
-![alt-text-1](images/faq_images/qa_gc_mask_syntetic1.png "title-1") ![alt-text-2](images/faq_images/qa_gc_mask_syntetic1.png "title-2")
+<p float="left">
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" />
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" /> 
+  <img src="images/faq_images/qa_gc_mask_syntetic1.png" width="100" />
+</p>
+
 2. Binary Mask
 <div align="center">
     <img src="images/binary_mask.png"/>
