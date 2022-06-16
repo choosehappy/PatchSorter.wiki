@@ -35,9 +35,22 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 ## What are the various types of Mask image supported by PatchSorter(PS)?
 PS supports four types of masks, 
 1. QuickAnnotator Masks(Masks obtained out of QuickAnnotator)
+It can be a rgb mask with color codes 
+<div align="center">
+    <img src="images/qa_mask.png"/>
+</div>
 2. Binary Mask
+<div align="center">
+    <img src="images/binary_mask.png"/>
+</div>
 3. Indexed Mask
+<div align="center">
+    <img src="images/labelled_mask.png"/>
+</div>
 4. Labelled Mask
+<div align="center">
+    <img src="images/indexed_mask.png"/>
+</div>
 
 ## What is the format of csv list for File Upload?
 
