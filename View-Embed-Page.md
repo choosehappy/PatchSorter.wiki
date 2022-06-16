@@ -31,7 +31,9 @@ A quick view of show patches show the distribution after iterative training and 
 <div align="center">
     <img src="images/view_embed/show_patches_training_embed_iteration1.png"/>
 </div>
-###### 5. Class distribution Enhanced.
+
+###### 5.Class distribution Enhanced
+
 <div align="center">
     <img src="images/view_embed/patches_class_lymphocytes.png"/>
 </div>
