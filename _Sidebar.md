@@ -11,7 +11,8 @@ Here is the catalogue for PS's wiki page:
 - [Image Output Page](https://github.com/choosehappy/PatchSorter/wiki/Image-Output-Page)
 2. [User Guide](https://github.com/choosehappy/PatchSorter/wiki/User-Guide)
 - [Hyper-Parameter](https://github.com/choosehappy/PatchSorter/wiki/Hyper-Parameter)
-<!-- - [Workflow Chart](https://github.com/choosehappy/PatchSorter/wiki/Worflow-Chart) -->
 - [User Manual](https://github.com/choosehappy/PatchSorter/wiki/User-Manual)
 - [Best Practice](https://github.com/choosehappy/PatchSorter/wiki/Best-Practice)
 3. [Frequently Asked Questions](https://github.com/choosehappy/PatchSorter/wiki/Frequently-Asked-Questions)
+
+<!-- - [Workflow Chart](https://github.com/choosehappy/PatchSorter/wiki/Worflow-Chart) -->
